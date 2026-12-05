@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <!-- Paleta do Meu Diário de Viagens -->
+    <color name="verde_petroleo">#0F6E56</color>
+    <color name="verde_escuro">#085041</color>
+    <color name="verde_claro">#9FE1CB</color>
+    <color name="verde_fundo">#E1F5EE</color>
+    <color name="coral">#D85A30</color>
+    <color name="cinza_fundo">#F5F5F2</color>
+    <color name="cinza_texto">#5F5E5A</color>
+</resources>

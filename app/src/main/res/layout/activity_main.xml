@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical">
+
+    <TextView
+        style="@style/Titulo"
+        android:text="Minhas viagens" />
+
+    <TextView
+        android:id="@+id/txtDica"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/verde_fundo"
+        android:padding="10dp"
+        android:text="Dica: gire o celular rápido para abrir uma nova viagem"
+        android:textColor="@color/verde_escuro"
+        android:textSize="13sp" />
+
+    <ListView
+        android:id="@+id/listaViagens"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:divider="@color/verde_fundo"
+        android:dividerHeight="1dp" />
+
+    <TextView
+        android:id="@+id/txtVazio"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:padding="24dp"
+        android:text="Registre sua primeira viagem tocando em Nova viagem"
+        android:textColor="@color/cinza_texto"
+        android:visibility="gone" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="12dp">
+
+        <Button
+            android:id="@+id/btnMapa"
+            style="@style/BotaoSecundario"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="8dp"
+            android:layout_weight="1"
+            android:text="Ver mapa" />
+
+        <Button
+            android:id="@+id/btnNovaViagem"
+            style="@style/BotaoPrincipal"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="+ Nova viagem" />
+    </LinearLayout>
+
+</LinearLayout>
